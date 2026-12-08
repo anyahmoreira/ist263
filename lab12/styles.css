@@ -60,5 +60,6 @@ table, th, td {border: 1px solid black;}
 table {border-collapse: collapse;}
 th, td {padding: 0.5rem;}
 th {background-color: #3b2a22; color: #F3E9DC;}
-.evenrow {background-color: #d6d6f5;}
+.evenrow {background-color: #d6d6f5; color: #1F1A17;}
+.row1 a, .row2 a {color: #6B2D3A; text-decoration: underline;}
 
