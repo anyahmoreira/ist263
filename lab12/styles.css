@@ -1,0 +1,64 @@
+body {
+    background-color: #E6E6FA;
+    color: #1F1A17;
+}
+
+h1, h2 {
+    color: #6B2D3A;
+}
+
+a {
+    color: #8A4B3A;
+}
+
+a:hover {
+    color: #6B2D3A;
+}
+
+nav{background-color: #3b2a22;}
+
+nav a {color: #F4C6D0;}
+nav a:hover {color: #F3E9DC;}
+nav {padding: 10px;}
+nav{margin-bottom: 30px;}
+
+.banner {max-width: 100%;}
+
+.left {float: left;}
+.right {float: right;}
+footer {border-top: 1px solid #999; overflow: auto;}
+
+.row1, .row2 {display: flex; flex-wrap: wrap; margin: 10px; padding: 20px; background-color: #edb8ee; border-radius: 1em;}
+.col {flex: 1; min-width: 250px; padding: 0 10px;}
+iframe {height: 450px;}
+.col label {font-weight: bold;}
+.col input[type="text"], .col input[type="email"], .col textarea {width: 100%; box-sizing: border-box; padding: 8px;}
+.col input[type="submit"] {padding: 8px 10px;}
+
+@media screen and (max-width: 768px) {
+    nav a {display: block; width: 100%; padding: 10px; box-sizing: border-box;}
+    nav span {display: none;}
+}
+
+.banner {max-width: 100%; height: auto;}
+
+/* Skip to content link */
+.skip-link {position: absolute; left: -9999px;}
+.skip-link:focus {left: 0; top: 0; z-index: 100; padding: 0.5rem 1rem; background: #000; color: #fff;}
+
+/* Visible keyboard focus */
+a:focus, input:focus, textarea:focus {outline: 3px solid #6B2D3A; outline-offset: 2px;}
+nav a:focus {outline-color: #F3E9DC;}
+
+/* Darker links on the pink boxes for contrast */
+.row1 a, .row2 a {color: #6B2D3A; text-decoration: underline;}
+
+fieldset {border: 1px solid #6B2D3A;}
+
+/* Skills table (moved from the inline style tag) */
+table, th, td {border: 1px solid black;}
+table {border-collapse: collapse;}
+th, td {padding: 0.5rem;}
+th {background-color: #3b2a22; color: #F3E9DC;}
+.evenrow {background-color: #d6d6f5;}
+
