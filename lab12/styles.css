@@ -60,6 +60,7 @@ table, th, td {border: 1px solid black;}
 table {border-collapse: collapse;}
 th, td {padding: 0.5rem;}
 th {background-color: #3b2a22; color: #F3E9DC;}
-.evenrow {background-color: #d6d6f5; color: #1F1A17;}
-.row1 a, .row2 a {color: #6B2D3A; text-decoration: underline;}
-
+.evenrow {background-color: #d6d6f5 !important; color: #1F1A17 !important;}
+.row1 a, .row2 a {color: #4a1f29 !important; text-decoration: underline;}
+th {background-color: #3b2a22 !important; color: #F3E9DC !important;}
+h1, h2 {color: #4a1f29 !important;}
